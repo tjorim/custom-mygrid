@@ -3,7 +3,7 @@
   "sources": [
     {
       "repository": "tjorim/ha-mygrid-modbus",
-      "revision": "3e92c5b6bc8970638168d947601b9b2b68ba1e10",
+      "revision": "1ff3c0f32058125fd5e5400fe579a2969ca8aa9f",
       "branch": "main",
       "pages": [
         {
@@ -28,7 +28,7 @@
     },
     {
       "repository": "tjorim/ha-mygrid-voltbridge",
-      "revision": "59e88dfebe3f3e4133210924815aa0273d7b0c5c",
+      "revision": "b63e28cc661f69f6d59ca5d1b8bf1174e985915d",
       "branch": "main",
       "pages": [
         {
@@ -47,7 +47,7 @@
     },
     {
       "repository": "tjorim/python-mygrid-modbus",
-      "revision": "bdf9a4179bbfb6a7ff20c006a5147dcceb581cd6",
+      "revision": "ab129f860ca098c30ff2599ff87bdaa19803b765",
       "branch": "main",
       "pages": [
         {
@@ -78,7 +78,7 @@
     },
     {
       "repository": "tjorim/python-mygrid-voltbridge",
-      "revision": "e448dbb41046886903b01547bd44975d77dc81c6",
+      "revision": "1ae5060568211f42c50e912ec250e107ff4dfe32",
       "branch": "main",
       "pages": [
         {
